@@ -1,0 +1,10 @@
+build/
+*.o
+*.so
+*.dylib
+*.dll
+*.a
+CMakeFiles/
+cmake-build-*/
+.cache/
+compile_commands.json
